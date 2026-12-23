@@ -1,0 +1,31 @@
+dataset,method,target_recall_pct,graph_io_per_query,physical_graph_read_mib_per_query,source_summary
+SIFT100M,DiskANN,90,54.197,0.212,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SIFT100M,PipeANN,90,51.885,0.203,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SIFT100M,Starling,90,41.846,0.163,experiment/02_multithread_four_methods/recall_matched.csv (BNF)
+SIFT100M,NavID,90,38.854,0.152,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SIFT100M,DiskANN,95,122.635,0.479,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SIFT100M,PipeANN,95,121.567,0.475,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SIFT100M,Starling,95,88.729,0.347,experiment/02_multithread_four_methods/recall_matched.csv (BNF)
+SIFT100M,NavID,95,86.390,0.337,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+DEEP100M,DiskANN,90,75.143,0.294,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+DEEP100M,PipeANN,90,74.384,0.291,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+DEEP100M,Starling,90,64.104,0.250,experiment/02_multithread_four_methods/recall_matched.csv (BNF)
+DEEP100M,NavID,90,53.658,0.210,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+DEEP100M,DiskANN,95,125.205,0.489,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+DEEP100M,PipeANN,95,125.215,0.489,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+DEEP100M,Starling,95,105.339,0.411,experiment/02_multithread_four_methods/recall_matched.csv (BNF)
+DEEP100M,NavID,95,89.755,0.351,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SPACEV100M,DiskANN,90,44.563,0.174,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SPACEV100M,PipeANN,90,41.981,0.164,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SPACEV100M,Starling,90,28.835,0.113,experiment/02_multithread_four_methods/recall_matched.csv (BNF)
+SPACEV100M,NavID,90,32.216,0.126,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SPACEV100M,DiskANN,95,80.861,0.316,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SPACEV100M,PipeANN,95,81.063,0.317,runs/three100m-dense-recall90-95-threads-20261115/recall_matched_mean.csv
+SPACEV100M,Starling,95,43.461,0.170,experiment/02_multithread_four_methods/recall_matched.csv (BNF)
+SPACEV100M,NavID,95,50.202,0.196,runs/three100m-dense-recall90-95-threads-20261115/summary.csv (recent L sweep)
+wiki-all,DiskANN,90,44.714,0.175,experiment/13_wiki_all_pq128/recall_matched.csv PQ128
+wiki-all,PipeANN,90,36.392,0.142,experiment/13_wiki_all_pq128/recall_matched.csv PQ128
+wiki-all,NavID,90,31.564,0.123,runs/wiki-pq128-navid-meml10-threads-20261118/recall_matched.csv (mem_L=10)
+wiki-all,DiskANN,95,58.841,0.230,experiment/13_wiki_all_pq128/recall_matched.csv PQ128
+wiki-all,PipeANN,95,53.647,0.210,experiment/13_wiki_all_pq128/recall_matched.csv PQ128
+wiki-all,NavID,95,44.535,0.174,runs/wiki-pq128-navid-meml10-threads-20261118/recall_matched.csv (mem_L=10)

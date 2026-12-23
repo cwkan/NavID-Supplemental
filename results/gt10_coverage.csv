@@ -1,0 +1,4 @@
+arm,queries,navigation_anchors,mean_cached_owner_rows,mean_raw_id_slots,mean_unique_ids,mean_gt10_hits,mean_gt10_coverage_pct,mean_unique_gt10_fraction_pct,mean_raw_gt10_slot_fraction_pct,mean_raw_gt10_occurrences,mean_gt10_hits_including_local_owner_ids,zero_gt10_queries_pct,all_gt10_queries_pct
+pq_nearest512,10000,12,0.0,6144.0,5394.0277,5.5404,55.404,0.10713444041646691,0.18175130208333332,11.1668,5.5404,3.98,9.66
+full_l2_nearest512,10000,12,0.0,6144.0,5359.3583,5.7089,57.089,0.11128214528683503,0.19273763020833332,11.8418,5.7089,3.63,10.88
+adj_local_endpoints,10000,12,149.2385,7049.3503,6351.1802,4.1053,41.053,0.06891016703721838,0.10167725744381473,6.9228,4.1054,5.71,1.23
